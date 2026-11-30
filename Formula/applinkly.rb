@@ -4,27 +4,27 @@
 class Applinkly < Formula
   desc "Put the apps of this machine on their public AppLinkly addresses"
   homepage "https://applinkly.com"
-  version "0.35.0"
+  version "0.35.1"
 
   on_macos do
     on_arm do
-      url "https://api.applinkly.com/v1/releases/applinkly-0.35.0-darwin-arm64"
-      sha256 "47579db24ce4ad5f27f554428f4f0cb4e5dc05b8d8f3633d1930649651a9f24d"
+      url "https://api.applinkly.com/v1/releases/applinkly-0.35.1-darwin-arm64"
+      sha256 "be2f7e81d396f5bbb6b953e6223c23bf002f250f19d6f105300d27b2699a7445"
     end
     on_intel do
-      url "https://api.applinkly.com/v1/releases/applinkly-0.35.0-darwin-amd64"
-      sha256 "af1f9af7f80facf568aa6e2562bb0c867ac0006a78e6cec1bf9822fbe2a5c6e1"
+      url "https://api.applinkly.com/v1/releases/applinkly-0.35.1-darwin-amd64"
+      sha256 "5807137800852b3499e572062a161912a0c6200035889fd70af1ba1ddee2a9c4"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://api.applinkly.com/v1/releases/applinkly-0.35.0-linux-arm64"
-      sha256 "1aa3e4eeccdafe464fd0dbc4062068a39afda1fda69407ddac6e6110abf8157f"
+      url "https://api.applinkly.com/v1/releases/applinkly-0.35.1-linux-arm64"
+      sha256 "d1d5eccd766186c898d2f212edbf9a1020dd66bfefe9fed930230ab1d4ad31da"
     end
     on_intel do
-      url "https://api.applinkly.com/v1/releases/applinkly-0.35.0-linux-amd64"
-      sha256 "1941c5e89f8a273bb660fd3076926ceb3f37e22fa9d7e2f0787871667592dd93"
+      url "https://api.applinkly.com/v1/releases/applinkly-0.35.1-linux-amd64"
+      sha256 "b147d6bbac115dc7c325a0ae8f71d68fa96e527b625b93121728cf0204fb62ae"
     end
   end
 
